@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Painel Administrativo - WEBPASS</title>
+    <link rel="stylesheet" href="../css/adm.css">
+</head>
+<body>
+
+    <div class="container-painel">
+        <header class="topo-painel">
+            <h1>Gerenciamento de Moradores</h1>
+            
+            <div class="controles">
+                <div class="busca-container">
+                    <input type="text" placeholder="Pesquisar morador...">
+                    <select>
+                        <option value="bloco">Bloco</option>
+                        <option value="ap">N° Apartamento</option>
+                    </select>
+                </div>
+
+                <button class="btn-adicionar">
+                    + Adicionar Morador
+                </button>
+
+            </div>
+        </header>
+
+        <table class="tabela-moradores">
+            <thead>
+                <tr>
+                    <th>Nome Completo</th>
+                    <th>Bloco</th>
+                    <th>N° Apartamento</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>João Silva Sauro</td>
+                    <td>B</td>
+                    <td>204</td>
+                </tr>
+                <tr>
+                    <td>Maria Oliveira</td>
+                    <td>A</td>
+                    <td>101</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+
+</body>
+</html>

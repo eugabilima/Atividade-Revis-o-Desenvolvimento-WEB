@@ -1,0 +1,98 @@
+c {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background-color: #e4d75b;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.container-geral3{
+    display: flex;
+    width: 850px;
+    height: 500px;
+    background-color: #ffffff;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+}
+
+.painel-cadastrofun{
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 40px;
+}
+
+.painel-cadastrofun h1{
+    font-size: 18px;
+    color: #D4AF37;
+    margin-bottom: 30px;
+    letter-spacing: 1px;
+}
+
+input{
+    width: 100%;
+    max-width: 280px;
+    padding: 12px;
+    margin-bottom: 15px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    background-color: #fcfcfc;
+    font-size: 14px;
+    outline: none;
+}
+
+input:focus{
+    border-color: #D4AF37;
+}
+
+button{
+    width: 100%;
+    max-width: 280px;
+    padding: 12px;
+    background-color: #000000;
+    color: #ffffff;
+    border: none;
+    border-radius: 5px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+    margin-top: 10px;
+}
+
+button:hover{
+    background-color: #333;
+}
+
+.painel-bemvindo{
+    flex: 1;
+    background-color: #D4AF37;
+    color: #ffffff;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 40px;
+    text-align: center;
+}
+
+.painel-bemvindo h1{
+    font-size: 32px;
+    margin-bottom: 15px;
+    font-weight: bold;
+}
+
+.painel-bemvindo h2{
+    font-size: 16px;
+    font-weight: normal;
+    line-height: 1.5;
+    opacity: 0.9;
+}

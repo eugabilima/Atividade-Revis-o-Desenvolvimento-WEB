@@ -1,4 +1,3 @@
-
 body{
     background-color: #e4d75b;
     font-family: sans-serif;
@@ -14,7 +13,7 @@ body{
     display: flex;
     width: 850px;
     height: 450px;
-    background: #fff8d3;
+    background: #fafafa;
     border-radius: 15px;
     overflow: hidden; 
     box-shadow: 0 10px 25px rgba(0,0,0,0.1);
@@ -66,4 +65,11 @@ button{
 button:hover{
     background: #f8f7c1;
     color: #000;
+}
+
+a {
+    text-decoration: none;
+    width: 100%;
+    display: flex;
+    justify-content: center;
 }

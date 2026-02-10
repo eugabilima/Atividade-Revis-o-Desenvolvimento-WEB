@@ -1,0 +1,113 @@
+d {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #e4d75b; 
+    font-family: sans-serif;
+    padding: 60px 20px;
+}
+
+.voltar-topo {
+    position: absolute;
+    top: 20px;
+    left: 20px;
+    text-decoration: none;
+    color: #000;
+    font-weight: bold;
+    padding: 8px 15px;
+    border: 1px solid #000;
+    border-radius: 5px;
+}
+
+.container-painel {
+    max-width: 1000px;
+    margin: 0 auto;
+    background: #fff;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.05);
+}
+
+.topo-painel h1 {
+    font-size: 24px;
+    margin-bottom: 30px;
+    color: #333;
+}
+
+.controles {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 30px;
+    gap: 20px;
+}
+
+.busca-container {
+    display: flex;
+    gap: 10px;
+    flex: 1;
+}
+
+.busca-container input {
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    width: 60%;
+}
+
+.busca-container select {
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    background: #fff;
+}
+
+.btn-adicionar {
+    background-color: #D4AF37;
+    color: #000;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 50px;
+    font-weight: bold;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    transition: 0.3s;
+    white-space: nowrap;
+}
+
+.btn-adicionar span {
+    font-size: 10px;
+}
+
+.btn-adicionar:hover {
+    background-color: #000;
+    color: #fff;
+}
+
+.tabela-moradores {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 10px;
+}
+
+.tabela-moradores th {
+    background-color: #000;
+    color: #fff;
+    text-align: left;
+    padding: 15px;
+}
+
+.tabela-moradores td {
+    padding: 15px;
+    border-bottom: 1px solid #eee;
+    color: #444;
+}
+
+.tabela-moradores tr:hover {
+    background-color: #fffde3; /* Efeito ao passar o mouse na linha */
+}
